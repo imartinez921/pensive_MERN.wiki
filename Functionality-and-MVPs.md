@@ -5,3 +5,7 @@
 5) Rich text editor
 6) Character, plot, conflict, character, and setting tags to be accessed across books or chapters
 7) Production ReadMe
+
+
+
+*Future features: Importing rich text files into the app; Writer / Editor profiles; ability to share writings from Writers to Editors; Editor functionality to create tasklists for Writers on any page; Editor commenting functionality on text editor; email notifications for both parties*
