@@ -1,4 +1,3 @@
-# Background and Overview
 ![](https://i.imgur.com/1iNzFAB.png)
 
 *(Logo credit: [Michael Ng Cen](https://github.com/MichaelNgCen))*
