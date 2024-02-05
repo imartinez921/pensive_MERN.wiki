@@ -1,5 +1,5 @@
 1) User auth login, signup, and demo user
-2) Home dashboard with CRUD functions for book projects
+2) Home dashboard with create, read, update, and delete (CRUD) functions for book projects
 3) Chapter, plot, conflict, characters, and setting creation forms (CRUD functions) saved to each book project
 4) Minimalistic rich text editor for composing text
 
